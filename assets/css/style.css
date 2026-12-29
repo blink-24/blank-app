@@ -12,6 +12,14 @@
   font-display: swap;
 }
 
+@font-face {
+  font-family: "Hahmlet";
+  src: url("../fonts/Hahmlet-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 :root {
   color-scheme: light dark;
 
@@ -20,11 +28,11 @@
   --card: #FCF9F3;
   --ink: #2A241D;
   --ink-2: #4A4137;
-  --muted: #7B7062;
+  --muted: #6F6354;
   --line: rgba(42, 36, 29, 0.14);
   --line-strong: rgba(42, 36, 29, 0.32);
-  --accent: #8B6B4A;
-  --accent-2: #B79A78;
+  --accent: #7C5C3C;
+  --accent-2: #96754F;
   --accent-soft: #EDE2D1;
   --shadow: 0 22px 50px -30px rgba(58, 44, 28, 0.35);
 
@@ -177,7 +185,7 @@ a { color: inherit; }
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: clamp(2.5rem, 9vw, 4.75rem) clamp(1.4rem, 6vw, 3.5rem) clamp(2rem, 7vw, 3.25rem);
+  padding: clamp(2.5rem, 9vw, 4.75rem) clamp(1.4rem, 6vw, 3.5rem) clamp(4.9rem, 11vw, 5.75rem);
   border: 1px solid var(--line);
   border-radius: 4px;
   background: var(--card);
@@ -791,6 +799,19 @@ main { display: block; }
 /* --------------------------------------------------------------------------
    모션 최소화 · 고대비
    -------------------------------------------------------------------------- */
+
+@media (max-height: 640px) {
+  .cover__frame {
+    min-height: auto;
+    padding-top: 2rem;
+    padding-bottom: 4.65rem;
+  }
+  .cover__eyebrow { margin-bottom: 1rem; }
+  .cover__ornament { margin-bottom: 1rem; }
+  .cover__date { margin-top: 1.2rem; }
+  .cover__line { margin-top: 1rem; line-height: 1.85; }
+  .cover__cue { bottom: .85rem; }
+}
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

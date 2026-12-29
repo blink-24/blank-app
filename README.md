@@ -24,6 +24,7 @@ assets/
   css/style.css                 디자인 (라이트/다크 모드 자동)
   js/main.js                    주소 복사 버튼, 토스트, 스크롤 등장 효과
   fonts/Pretendard-Bold.woff2   Pretendard Bold (기존 루트 TTF를 woff2로 변환)
+  fonts/Hahmlet-Regular.woff2   Hahmlet Regular (제목·이름용 명조, SIL OFL 1.1 — OFL-Hahmlet.txt)
   photos/photo-01~04.svg        사진 자리 일러스트 4장 (placeholder)
   favicon.svg
 .nojekyll                       GitHub Pages Jekyll 처리 생략
