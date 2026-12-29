@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="사진 자리 일러스트 1 — 두 개의 반지">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F7F0E4"/>
+      <stop offset="1" stop-color="#E7D8C2"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg1)"/>
+  <rect x="64" y="64" width="1072" height="1372" fill="none" stroke="#B79A78" stroke-opacity=".4" stroke-width="2"/>
+
+  <circle cx="600" cy="690" r="330" fill="#DECDB4" opacity=".55"/>
+  <circle cx="525" cy="700" r="145" fill="none" stroke="#8B6B4A" stroke-width="9"/>
+  <circle cx="675" cy="700" r="145" fill="none" stroke="#A9865F" stroke-width="9"/>
+
+  <g fill="none" stroke="#B79A78" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M352 430v36M334 448h36"/>
+    <path d="M852 478v28M838 492h28"/>
+    <path d="M760 1012v30M745 1027h30"/>
+  </g>
+  <circle cx="866" cy="922" r="7" fill="#B79A78" opacity=".7"/>
+  <circle cx="318" cy="836" r="5" fill="#B79A78" opacity=".7"/>
+
+  <line x1="500" y1="1236" x2="700" y2="1236" stroke="#B79A78" stroke-opacity=".55" stroke-width="2"/>
+  <text x="600" y="1318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="14" fill="#8B6B4A" fill-opacity=".72">PHOTO 01</text>
+</svg>

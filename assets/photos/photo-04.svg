@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="사진 자리 일러스트 4 — 편지 봉투">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F6EEE1"/>
+      <stop offset="1" stop-color="#E7D8C3"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg4)"/>
+  <rect x="64" y="64" width="1072" height="1372" fill="none" stroke="#B79A78" stroke-opacity=".4" stroke-width="2"/>
+
+  <circle cx="600" cy="730" r="320" fill="#DFCEB5" opacity=".5"/>
+
+  <rect x="330" y="560" width="540" height="360" rx="18" fill="#EFE2CD" stroke="#8B6B4A" stroke-width="6"/>
+  <path d="M338 584 L600 782 L862 584" fill="none" stroke="#8B6B4A" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M346 906 L520 744 M854 906 L680 744" fill="none" stroke="#B79A78" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+
+  <circle cx="600" cy="762" r="54" fill="#B08F68"/>
+  <path d="M600 784 C 585 773, 578 765, 578 755 C 578 746, 585 740, 592 740 C 596 740, 599 742, 600 745 C 601 742, 604 740, 608 740 C 615 740, 622 746, 622 755 C 622 765, 615 773, 600 784 Z" fill="#F7F0E4"/>
+
+  <g fill="none" stroke="#B79A78" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M320 380v34M303 397h34"/>
+    <path d="M880 470v28M866 484h28"/>
+    <path d="M820 960v26M807 973h26"/>
+  </g>
+
+  <line x1="500" y1="1236" x2="700" y2="1236" stroke="#B79A78" stroke-opacity=".55" stroke-width="2"/>
+  <text x="600" y="1318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="14" fill="#8B6B4A" fill-opacity=".72">PHOTO 04</text>
+</svg>

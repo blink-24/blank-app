@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1500" role="img" aria-label="사진 자리 일러스트 3 — 아치">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7F0E4"/>
+      <stop offset="1" stop-color="#E8DAC5"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1500" fill="url(#bg3)"/>
+  <rect x="64" y="64" width="1072" height="1372" fill="none" stroke="#B79A78" stroke-opacity=".4" stroke-width="2"/>
+
+  <path d="M410 1120 V690 A190 190 0 0 1 790 690 V1120 Z" fill="#EFE2CD" stroke="#8B6B4A" stroke-width="6"/>
+  <path d="M472 1120 V704 A128 128 0 0 1 728 704 V1120 Z" fill="#DFCCB2" opacity=".85"/>
+  <circle cx="600" cy="640" r="62" fill="#C09B72" opacity=".9"/>
+
+  <line x1="320" y1="1170" x2="880" y2="1170" stroke="#8B6B4A" stroke-opacity=".7" stroke-width="5"/>
+  <line x1="360" y1="1210" x2="840" y2="1210" stroke="#B79A78" stroke-opacity=".6" stroke-width="3"/>
+  <line x1="410" y1="1246" x2="790" y2="1246" stroke="#B79A78" stroke-opacity=".45" stroke-width="2"/>
+
+  <g fill="none" stroke="#B79A78" stroke-width="4" stroke-linecap="round" opacity=".85">
+    <path d="M300 470v34M283 487h34"/>
+    <path d="M900 560v28M886 574h28"/>
+  </g>
+
+  <text x="600" y="1318" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" letter-spacing="14" fill="#8B6B4A" fill-opacity=".72">PHOTO 03</text>
+</svg>
